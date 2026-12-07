@@ -37,6 +37,6 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "minitest", "~> 6.0"
   spec.add_development_dependency "rake", "~> 13.0"
   spec.add_development_dependency "rubocop", "~> 1.21"
-  spec.add_development_dependency "webmock", "~> 3.23"
+  spec.add_development_dependency "webmock", "~> 4.2"
   spec.add_development_dependency "yard", "~> 0.9"
 end
